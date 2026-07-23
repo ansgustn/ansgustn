@@ -1,16 +1,26 @@
-## Hi there 👋
+# 안녕하세요, 소프트웨어 엔지니어 문현수입니다.
 
-<!--
-**ansgustn/ansgustn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+문제 해결과 인간 대체 자동화에 깊은 관심을 가진 풀스택 개발자입니다. 
+인공지능을 실제 서비스에 접목하여 작업 효율을 극대화하는 기술에 매력을 느낍니다. 
+현장에서 작동하는 실용적인 시스템을 중시하며, 탄탄한 데이터베이스 설계 능력을 바탕으로 안정적인 아키텍처를 구현합니다.
 
-Here are some ideas to get you started:
+## Tech Stack
+* **Backend:** Node.js, Express, SQL
+* **Frontend & Mobile:** React, SwiftUI
+* **AI & Data:** RAG, 강화학습, MediaPipe, LLM
+* **Architecture:** DB 모델링, ERD 설계, 객체 지향 프로그래밍
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+* **직무환경 기반 주거지 탐색 시스템:** 2025 부울경 ICT 아이디어 경진대회 우수상 수상
+* **VR 환경 다중 카메라 핑거 트래킹 시스템:** MediaPipe와 Unity를 활용한 정밀 핸드 트래킹 및 VR 연동
+* **스마트 해운 물류 탄소 배출 예측 시스템:** AI 최적화 알고리즘 기반 선박 및 크레인 모니터링
+* **모바일-웹 연동 원격 시험 보안 시스템:** 스마트폰 센서 제어를 통한 AI 부정행위 실시간 감시망
+* **AI 기반 맞춤형 전자책 리더:** Gemini API를 활용한 대화형 독서 및 요약 지원
+* **지뢰 모드 숫자 야구:** 객체 지향 프로그래밍을 적용한 커스텀 로직 게임
+
+## Education & Activities
+* **ICT 신기술 역량강화 AI 응용 및 웹 실무 과정:** 160시간 프로젝트 기반 집중 교육 수료
+* **데이터베이스 설계 스터디 팀장:** 스키마 설계 및 DB 모델링 멘토링
+
+## Contact
+* Email: 본인 이메일 입력
