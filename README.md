@@ -6,7 +6,7 @@
 
 ## Tech Stack
 * **Backend:** Node.js, Express, SQL
-* **Frontend & Mobile:** React, c++, java
+* **Frontend & Mobile:** React, c++, Java, Html, css
 * **AI & Data:** RAG, 강화학습, MediaPipe, LLM
 * **Architecture:** DB 모델링, ERD 설계, 객체 지향 프로그래밍
 
